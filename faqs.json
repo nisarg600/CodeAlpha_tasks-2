@@ -1,0 +1,82 @@
+[
+  {
+    "question": "How do I reset or recover my account password?",
+    "answer": "To reset your password, click on 'Forgot Password' on the login screen, enter your registered email address, and follow the password reset link sent to your inbox."
+  },
+  {
+    "question": "How can I contact customer support or get help?",
+    "answer": "You can reach our customer support team 24/7 via email at support@example.com, via live chat on our website, or by calling our toll-free line at 1-800-555-0199."
+  },
+  {
+    "question": "Can I cancel or stop my order?",
+    "answer": "You can cancel your order within 30 minutes of placing it directly from your 'Order History' page. If it has already entered processing or shipping, please contact support immediately."
+  },
+  {
+    "question": "How do I track my order shipment or package?",
+    "answer": "Once your order ships, you will receive a confirmation email with a tracking number and courier link. You can also view live tracking updates under the 'My Orders' section of your profile."
+  },
+  {
+    "question": "What payment methods and cards do you accept?",
+    "answer": "We accept major credit and debit cards (Visa, MasterCard, American Express, Discover), PayPal, Apple Pay, Google Pay, and net banking."
+  },
+  {
+    "question": "What is your return policy and guarantee?",
+    "answer": "We offer a 30-day hassle-free return window for unopened or defective products in their original packaging. You can initiate a return through the 'Returns' tab in your account."
+  },
+  {
+    "question": "How long does a refund take to process and deposit?",
+    "answer": "Once our warehouse receives and inspects your returned package, your refund is initiated and typically reflects in your original payment method within 5 to 7 business days."
+  },
+  {
+    "question": "Do you offer international shipping and delivery abroad?",
+    "answer": "Yes, we ship to over 50 countries globally. International delivery typically takes between 7 to 15 business days depending on customs clearance and location."
+  },
+  {
+    "question": "How much does shipping cost or delivery fee?",
+    "answer": "Standard domestic shipping is $4.99 on orders under $50, and completely free on orders of $50 or more. Express and international shipping rates are calculated at checkout."
+  },
+  {
+    "question": "Can I change my delivery address or shipping destination after ordering?",
+    "answer": "If your order has not yet been dispatched, you can update your shipping address by viewing order details under 'My Orders' or by contacting customer support right away."
+  },
+  {
+    "question": "How do I apply a discount, promo code, or coupon?",
+    "answer": "Enter your coupon code in the 'Gift card or discount code' box during checkout and click 'Apply' before completing your transaction."
+  },
+  {
+    "question": "What should I do if I received a damaged or wrong item?",
+    "answer": "We apologize for the error! Please take clear photos of the damaged or incorrect item and email support@example.com within 48 hours for a prompt free replacement or refund."
+  },
+  {
+    "question": "How do I create or register a new user account?",
+    "answer": "Click on 'Sign Up' at the top right corner of the website, provide your name, email address, and a secure password, and verify your email through the link sent to your inbox."
+  },
+  {
+    "question": "How can I update my email address or phone number in profile?",
+    "answer": "Navigate to 'Account Settings' from your user menu, update your contact details, and save changes. A verification code will be sent to confirm the new details."
+  },
+  {
+    "question": "Are my payment details and credit card info secure?",
+    "answer": "Yes, your transactions and data are protected with industry-standard 256-bit SSL encryption and strict PCI-DSS compliance."
+  },
+  {
+    "question": "Do you offer digital gift cards or vouchers?",
+    "answer": "Yes, digital e-gift cards are available in amounts ranging from $10 to $500. They are emailed directly to the recipient with your personalized message."
+  },
+  {
+    "question": "What are customer support working hours and availability?",
+    "answer": "Our live chat and email support operate 24 hours a day, 7 days a week. Telephone phone support is available Monday through Friday from 8:00 AM to 8:00 PM EST."
+  },
+  {
+    "question": "How do I unsubscribe from marketing emails or newsletter?",
+    "answer": "You can click the 'Unsubscribe' link located at the bottom of any promotional email, or toggle newsletter preferences in your Account Settings."
+  },
+  {
+    "question": "Can I exchange an item for a different size or color?",
+    "answer": "Yes, exchanges can be requested through the 'Returns & Exchanges' section within 30 days of receiving your item, subject to product availability."
+  },
+  {
+    "question": "What should I do if my package shows delivered but is missing or not received?",
+    "answer": "Please check with neighbors, household members, or safe drop locations first. If it is still missing after 24 hours, contact customer support so we can file an inquiry with the carrier."
+  }
+]
