@@ -1,2 +1,5 @@
+# Core NLP & vectorization engine
 scikit-learn>=1.4.0
-streamlit>=1.30.0
+
+# Optional: Streamlit alternative web UI (web_app.py runs with stdlib only)
+# streamlit>=1.30.0
